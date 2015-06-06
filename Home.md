@@ -4,6 +4,8 @@ The idea behind this project is to create a sort of numerical "portfolio" of som
 
 These different solvers are coded in C++ 
 
+This project could also be seen as a general help for students who happen to be learning the different numerical techniques for solving fluid mechanics problems. People could eventually clone the repositery on their machines, run the solvers, check the details of the code (spot bugs and report them :)) and... maybe even come up with something better...
+
 Any comments are welcome!!! 
 
 # Radial Equilibrium Equation (REE) solver
