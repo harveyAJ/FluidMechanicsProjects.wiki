@@ -21,4 +21,12 @@ The entry point of the project is FluiMechanicsProjects.cpp which acts as a sort
 3. read input file 
 4. Basic GUI
 
-# 2D-Laplace Equation Solver for solving non-viscous irrotational incompressible flows over airfoils (within the small-disturbance approx. limits) 
+# 2D-Laplace Equation Solver for solving 
+
+In fluid mechanics, the Laplace equation can be used for solving non-viscous irrotational incompressible flows over airfoils (within the small-disturbance approx. limits)
+
+## Theoretical background
+
+## TODOs
+
+0. implement
