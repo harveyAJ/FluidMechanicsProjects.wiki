@@ -8,6 +8,8 @@ This project could also be seen as a general help for students who happen to be 
 
 Any comments are welcome!!! 
 
+The entry point of the project is FluiMechanicsProjects.cpp which acts as a sort of unit tester for each module present in the solution
+
 # Radial Equilibrium Equation (REE) solver
 
 ## Theoretical Background 
