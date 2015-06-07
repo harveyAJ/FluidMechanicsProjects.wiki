@@ -20,3 +20,5 @@ The entry point of the project is FluiMechanicsProjects.cpp which acts as a sort
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
 3. read input file 
 4. Basic GUI
+
+# 2D-Laplace Equation Solver for solving non-viscous irrotational incompressible flows over airfoils (within the small-disturbance approx. limits) 
