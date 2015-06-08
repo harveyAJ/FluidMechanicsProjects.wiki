@@ -19,6 +19,7 @@ The entry point of the project is FluiMechanicsProjects.cpp which acts as a sort
 1. implement analysis mode 
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
 3. read input file 
+4. The 1D meanline design/analysis solver should be external to REE project
 4. Basic GUI
 
 # 2D-Laplace Equation Solver
