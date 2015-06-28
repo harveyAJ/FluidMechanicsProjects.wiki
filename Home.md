@@ -15,10 +15,10 @@ The entry point of the project is FluiMechanicsProjects.cpp which acts as a sort
 ## Theoretical Background 
 
 ## TODOs 
-0. run other test cases + check 
+0. run case with specified pressure ratio (instead of specified whirl distribution at LE/TE)
 1. implement analysis mode 
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
-3. read input file 
+3. file parser class to read input file
 4. The 1D meanline design/analysis solver should be external to REE project
 4. Basic GUI
 
