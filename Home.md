@@ -8,19 +8,20 @@ This project could also be seen as a general help for students who happen to be 
 
 Any comments are welcome!!! 
 
-The entry point of the project is FluiMechanicsProjects.cpp which acts as a sort of unit tester for each module present in the solution
-
 # Radial Equilibrium Equation (REE) solver
 
 ## Theoretical Background 
 
 ## TODOs 
-0. run case with specified pressure ratio (instead of specified whirl distribution at LE/TE)
 1. implement analysis mode 
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
-3. file parser class to read input file
 4. The 1D meanline design/analysis solver should be external to REE project
-4. Basic GUI
+4. implement basic GUI (Qt?)
+5. Make FluidMechanicsProjects a library (dll) from which functions can be called by UnitTester (console window project)
+
+# 1D-meanline analysis solver for axial compressors 
+
+
 
 # 2D-Laplace Equation Solver
 
