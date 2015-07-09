@@ -8,6 +8,8 @@ This project could also be seen as a general help for students who happen to be 
 
 Any comments are welcome!!! 
 
+***
+
 # Radial Equilibrium Equation (REE) solver
 
 ## Theoretical Background 
@@ -19,9 +21,9 @@ Any comments are welcome!!!
 4. implement basic GUI (Qt?)
 5. Make FluidMechanicsProjects a library (dll) from which functions can be called by UnitTester (console window project)
 
-# 1D-meanline analysis solver for axial compressors 
+# 1D-meanline design solver for axial compressors 
 
-
+Use of velocity triangle and simple thermodynamic relationship at meanline. Ideally, loss models should be implemented to reach more accurate results.
 
 # 2D-Laplace Equation Solver
 
