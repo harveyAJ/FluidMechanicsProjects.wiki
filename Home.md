@@ -17,6 +17,26 @@ Any comments are welcome!!!
 ## TODOs 
 1. implement analysis mode 
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
+    std::vector<std::vector<double> > A;
+	_nStream = 4;
+	_nStation = 5;
+	int n(_nStream*_nStation);
+	std::vector<double> tmp(n, 0.);
+	A.resize(n, tmp);
+
+	for (int ii = 0; ii < n; ii++)
+	{
+		A[ii][ii] = 3;
+		if (ii<=n-2)
+			A[ii][ii + 1] = 4;
+		if (ii>=1)
+			A[ii][ii - 1] = 2;
+		if (ii<=n-1-_nStream)
+			A[ii][ii + _nStream] = 5;
+		if (ii>=_nStream)
+			A[ii][ii - _nStream] = 1;
+	}
+
 4. The 1D meanline design/analysis solver should be external to REE project
 4. implement basic GUI (Qt?)
 5. Make FluidMechanicsProjects a library (dll) from which functions can be called by UnitTester (console window project)
