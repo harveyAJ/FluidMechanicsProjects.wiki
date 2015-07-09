@@ -17,7 +17,7 @@ Any comments are welcome!!!
 ## TODOs 
 1. implement analysis mode 
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
-    std::vector<std::vector<double> > A;
+   `` std::vector<std::vector<double> > A;
 	_nStream = 4;
 	_nStation = 5;
 	int n(_nStream*_nStation);
@@ -35,7 +35,7 @@ Any comments are welcome!!!
 			A[ii][ii + _nStream] = 5;
 		if (ii>=_nStream)
 			A[ii][ii - _nStream] = 1;
-	}
+	}`this is some code`
 
 4. The 1D meanline design/analysis solver should be external to REE project
 4. implement basic GUI (Qt?)
