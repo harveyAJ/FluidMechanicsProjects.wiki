@@ -17,8 +17,8 @@ Any comments are welcome!!!
 ## TODOs 
 1. implement analysis mode 
 2. implement matrix solver to replace the not-fancy-at-all time relaxation technique
-`std::vector<std::vector<double> > A;
-	_nStream = 4;
+`std::vector<std::vector<double> > A;`
+	`_nStream = 4;`
 	_nStation = 5;
 	int n(_nStream*_nStation);
 	std::vector<double> tmp(n, 0.);
