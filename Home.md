@@ -45,6 +45,11 @@ Any comments are welcome!!!
 
 Use of velocity triangle and simple thermodynamic relationship at meanline. Ideally, loss models should be implemented to reach more accurate results.
 
+# Quasi-1D Euler Equation Solver 
+
+This program solves the Quasi-1D Euler equations for inviscid compressible flow of an ideal gas. It uses finite-volume grid and a time-marching technique. 
+ 
+
 # 2D-Laplace Equation Solver
 
 In fluid mechanics, the Laplace equation can be used for solving non-viscous irrotational incompressible flows over airfoils (within the small-disturbance approx. limits)
